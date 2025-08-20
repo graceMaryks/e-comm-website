@@ -1,0 +1,71 @@
+:root {
+            --primary-color:#fa1956 ;
+            --secondary-color: #80dafa;
+            --accent-color: #f0e8dd;
+            --third-color: #fd5c99;
+           
+            --gradient-1: linear-gradient(to right top, #fd5c99, #fe4e8a, #fe3f79, #fd2e68, #fa1956);
+            --gradient-2: linear-gradient(to right top, #80dafa, #7cd1f9, #7ac8f7, #7cbff3, #7fb5ef, #86b4ee, #8cb2ec, #92b1ea, #9bb7ec, #a3beee, #acc4f0, #b5cbf2);
+      --gradient-3:    linear-gradient(120deg, #f093fb 0%, #f5576c 100%);
+}
+
+body{
+    background-color: var(--accent-color);
+    height: 100vh;
+}
+
+/* sign-up */
+.page-one{
+    border: 2px solid var(--secondary-color);
+    background: var(--gradient-3);
+    
+}
+
+/* sign-in */
+.page-two{
+     border: 2px solid var(--secondary-color);
+    background: var(--gradient-3);
+}
+
+/* otp verification */
+.verify>button{
+    background: var(--secondary-color);
+    
+}
+.verify>button:hover{
+    background: var(--gradient-2) ;
+    box-shadow: 2px 1px 5px var(--secondary-color);
+}
+
+
+
+/* index- hero section*/
+
+
+.hero{
+    background: var(--gradient-1);
+    background-image: url("./images/pexels-rasul-lotfi-16110887-20039818.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: var(--accent-color);
+}
+
+/* index nav section  */
+
+.glamify{
+     background: var(--gradient-1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent; 
+}
+
+/* about us  */
+
+.philosophy{
+    background-image: url("./images/marble.jpg");
+}
+
+
+/* product info  */
+.line-product-info{
+    height: 2px;
+}
